@@ -1,0 +1,3 @@
+@echo off
+echo Starting SystemMonitor in taskbar...
+pythonw system_tray.py

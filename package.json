@@ -1,0 +1,33 @@
+{
+    "name": "system-monitor",
+    "version": "1.0.0",
+    "description": "A beautiful, real-time system performance monitoring dashboard with taskbar integration",
+    "main": "index.html",
+    "scripts": {
+        "start": "npx http-server -p 8000 -o",
+        "dev": "npx http-server -p 8000 -o -c-1"
+    },
+    "keywords": [
+        "system-monitor",
+        "performance",
+        "dashboard",
+        "cpu-monitor",
+        "temperature-monitor",
+        "real-time",
+        "visualization",
+        "charts",
+        "metrics"
+    ],
+    "author": "Professional Software Engineer",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/yourusername/system-monitor.git"
+    },
+    "bugs": {
+        "url": "https://github.com/yourusername/system-monitor/issues"
+    },
+    "homepage": "https://github.com/yourusername/system-monitor#readme",
+    "devDependencies": {},
+    "dependencies": {}
+}
